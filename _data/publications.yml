@@ -1,21 +1,23 @@
 main:
+  - title: "Adaptive Spectral Token Learning for EEG-Based Intention Decoding Under Open-Ended Speech"
+    authors: "<strong>Seung-Han Kim</strong>, Ha-Na Jo, Seong-Whan Lee"
+    conference_short: "IEEE Access"
+    conference: "IEEE Access"
+    notes: "Under revision; not yet published"
 
-  - title: Continual Learning for Abdominal Multi-Organ and Tumor Segmentation
-    authors: Yixiao Zhang, Xinyi Li, Huimiao Chen, Alan Yuille, <strong>Yaoyao Liu*</strong>, Zongwei Zhou* (*Corresponding authors)
-    conference_short: MICCAI
-    conference: International Conference on Medical Image Computing and Computer-Assisted Intervention <strong>(MICCAI)</strong>, 2023.
-    pdf: https://arxiv.org/pdf/2306.00988.pdf
-    code: https://github.com/MrGiovanni/ContinualLearning
-    bibtex: https://bib.yliu.me/MICCAI23.txt
-    image: ./assets/img/teaser_example_2.webp
-    notes: Early Accept
+  - title: "Toward Robust EEG-Based Speech Detection Using Vowel-Specific Temporal and Spectral Features"
+    authors: "<strong>Seung-Han Kim</strong>, Seo-Hyun Lee"
+    conference_short: "BCI 2027"
+    conference: "15th International Winter Conference on Brain-Computer Interface (BCI 2027), Jeongseon, Korea, February 2027"
+    notes: "Accepted; poster presentation scheduled"
 
-  - title: "Mnemonics Training: Multi-Class Incremental Learning without Forgetting"
-    authors: <strong>Yaoyao Liu</strong>, Yuting Su, An-An Liu, Bernt Schiele, Qianru Sun
-    conference_short: CVPR
-    conference: IEEE/CVF Conference on Computer Vision and Pattern Recognition <strong>(CVPR)</strong>, 2020.
-    pdf: https://arxiv.org/pdf/2002.10211.pdf
-    code: https://github.com/yaoyao-liu/class-incremental-learning/tree/main/mnemonics-training
-    page: https://class-il.mpi-inf.mpg.de/mnemonics/
-    notes: Oral Presentation
-    image: ./assets/img/teaser_example.webp
+  - title: "가상현실에서 짧은 신호 길이를 활용한 시간영역 SSVEP-BCI 시스템 속도 향상"
+    authors: "<strong>Seung-Han Kim</strong>, Taegyun Jin, Hyemin Park, Heejae Jung"
+    conference_short: "KCC 2024"
+    conference: "Korea Computer Congress (KCC 2024), Jeju, Korea, June 2024"
+    notes: "Oral presentation"
+
+  - title: "VGG-Kface: An Optimization Study on Korean Face Recognition Using VGG-Face"
+    authors: "Seong-Chan Lee, <strong>Seung-Han Kim</strong>, Min-Gyeong Kim, Min-jin Cho, Beom-Seok Ko"
+    conference_short: "KIPS"
+    conference: "Korea Information Processing Society (KIPS), 2023"

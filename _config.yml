@@ -1,27 +1,24 @@
 # Basic Information
-title: Your Name
-position: Ph.D. Student
-affiliation: Your Affiliation
-affiliation_link: https://www.example.edu/
-email: yourname (at) example.edu
+title: "Seung-Han Kim"
+position: "M.S. Student in Artificial Intelligence"
+affiliation: "Korea University"
+affiliation_link: "https://www.korea.ac.kr/"
+email: "s_h_kim (at) korea.ac.kr"
 
 # Search Engine Optimization (SEO)
 # The following information is used to improve the website traffic from search engines, e.g., Google.
-keywords: minimal light
-description: The Minimal Light is a simple and elegant Jekyll theme for an academic personal homepage.
-canonical: https://minimal-light-theme.yliu.me/
+keywords: "Seung-Han Kim, Korea University, neural signal decoding, brain-computer interfaces, domain generalization, neural foundation models"
+description: "Academic homepage of Seung-Han Kim, a graduate researcher in neural signal decoding and brain-computer interfaces at Korea University."
+canonical: "https://seunghan11.github.io/"
 
 # Links
 # If you don't need one of them, you may delete the corresponding line.
-google_scholar: https://scholar.google.com/
 cv_link: assets/files/curriculum_vitae.pdf
-github_link: https://github.com/
-linkedin: https://www.linkedin.com/
-twitter: https://twitter.com/
+github_link: "https://github.com/seunghan11"
 
-# Images (e.g., your profile picture and your website's favicon)
+# Images (upload your own portrait to assets/img/avatar.png first)
+# avatar: ./assets/img/avatar.png
 # "favicon" and "favicon_dark" are used for the light and dark modes, respectively.
-avatar: ./assets/img/avatar.png
 favicon: ./assets/img/favicon.png
 favicon_dark: ./assets/img/favicon-dark.png
 
