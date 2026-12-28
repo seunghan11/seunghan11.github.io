@@ -41,7 +41,7 @@ layout: portfolio
     <p class="my-work"><strong>My work:</strong> EEG and speech data acquisition, Model development, spectral token learning and neural decoding evaluation.</p>
   </article>
   <article class="research-entry">
-    <div class="entry-meta"><span>Oct. 2025 – Present</span><span class="status">Ongoing</span></div>
+    <div class="entry-meta"><span>Aug. 2025 – Present</span><span class="status">Ongoing</span></div>
     <h3>Clinical EEG Dataset Development for Patients with Speech and Language Disorders</h3>
     <p class="topic-tags">Clinical EEG · Dataset development · Speech disorders</p>
     <p>Contributing to a multi-session EEG dataset for overt, imagined and whispered speech in individuals with dysarthria and aphasia. The dataset manuscript describes 21 participants and 31 task sessions.</p>
