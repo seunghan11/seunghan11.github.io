@@ -1,73 +1,121 @@
 ---
-layout: homepage
+layout: portfolio
 ---
 
-## About Me
+<section id="about" class="page-section about-section" aria-labelledby="about-heading">
+  <h2 id="about-heading">About</h2>
+  <p>I am a master's student in the Department of Artificial Intelligence at Korea University, advised by Prof. Seong-Whan Lee. My research focuses on adaptive and generalizable AI for neural signal understanding, particularly invasive and non-invasive brain-computer interfaces (BCIs).</p>
+  <p>I study how neural signals vary across individuals and recording sessions, and develop learning methods that remain effective under these changes. I am interested in extending this work toward clinical neural signal analysis and neural foundation models.</p>
+  <div class="interests">
+    <h3>Research Interests</h3>
+    <ul class="interest-list">
+      <li>Brain–Computer Interface</li>
+      <li>Neural Signal Decoding</li>
+      <li>Domain Generalization</li>
+      <li>Foundation Models</li>
+    </ul>
+  </div>
+</section>
 
-I am a master's student in the Department of Artificial Intelligence at Korea University, advised by Prof. Seong-Whan Lee, and a graduate researcher at the Pattern Recognition & Machine Learning Lab.
+<section id="research" class="page-section" aria-labelledby="research-heading">
+  <div class="section-heading"><h2 id="research-heading">Selected Research</h2><span class="section-meta">2023 – Present</span></div>
+  <article class="research-entry">
+    <div class="entry-meta"><span>Sep. 2026 – Present</span><span class="status">Ongoing</span></div>
+    <h3>Calibration-Free Intracortical Speech Decoding via Temporal Domain Generalization</h3>
+    <p class="topic-tags">Invasive BCI · Neural drift · Temporal generalization</p>
+    <p>Investigating longitudinal neural variability and developing adaptive neural decoders for speech decoding in unseen recording sessions without target-session calibration.</p>
+    <p class="my-work"><strong>My work:</strong> Neural distribution analysis, temporal modeling, decoder design and experimental evaluation.</p>
+  </article>
+  <article class="research-entry">
+    <div class="entry-meta"><span>Jan. – Oct. 2026</span><span class="status">Manuscript under revision</span></div>
+    <h3>Adaptive Spectral Token Learning for EEG-Based Intention Decoding Under Open-Ended Speech</h3>
+    <p class="topic-tags">EEG · Spectral representations · Cross-subject generalization</p>
+    <p>Exploring adaptive spectral representations for intention decoding during freely generated speech, using EEG data paired with audio. The study draws on 22,500 trials from 25 participants.</p>
+    <p class="my-work"><strong>My work:</strong> Model development, spectral token learning and neural decoding evaluation.</p>
+  </article>
+  <article class="research-entry">
+    <div class="entry-meta"><span>Oct. 2025 – Present</span><span class="status">Ongoing</span></div>
+    <h3>Clinical EEG Dataset Development for Patients with Speech and Language Disorders</h3>
+    <p class="topic-tags">Clinical EEG · Dataset development · Speech disorders</p>
+    <p>Contributing to a multi-session EEG dataset for overt, imagined and whispered speech in individuals with dysarthria and aphasia. The dataset manuscript describes 21 participants and 31 task sessions.</p>
+    <p class="my-work"><strong>My work:</strong> Clinical EEG data collection.</p>
+  </article>
+  <article class="research-entry">
+    <div class="entry-meta"><span>Sep. – Dec. 2023</span><span class="status">Completed</span></div>
+    <h3>Deep SSVEP Speller Implementation</h3>
+    <p class="topic-tags">EEG · SSVEP · BCI implementation</p>
+    <p>Implemented and evaluated an SSVEP-based speller, porting the model implementation from MATLAB to Python.</p>
+    <p class="my-work"><strong>My work:</strong> Model implementation and dataset evaluation.</p>
+  </article>
+</section>
 
-My research focuses on developing robust and generalizable AI models for invasive and non-invasive neural signals. I study neural variability across individuals and recording sessions, with the goal of enabling reliable neural decoding in previously unseen conditions. I am also interested in extending this work toward neural foundation models and clinically relevant biosignal analysis.
+<section id="publications" class="page-section" aria-labelledby="publications-heading">
+  <h2 id="publications-heading">Publications</h2>
+  {% assign groups = "journal|Journal Manuscripts,international|International Conferences,domestic|Domestic Conferences" | split: "," %}
+  {% for group in groups %}
+    {% assign parts = group | split: "|" %}
+    {% assign entries = site.data.publications.main | where: "category", parts[0] %}
+    {% if entries.size > 0 %}
+    <div class="publication-group">
+      <h3 class="group-title">{{ parts[1] }}</h3>
+      {% for paper in entries %}
+      <article class="record">
+        <h4 class="record-title">{{ paper.title | escape }}</h4>
+        <p class="authors">{{ paper.authors }}</p>
+        <p class="venue"><em>{{ paper.conference | escape }}</em>{% if paper.notes %} · {{ paper.notes | escape }}{% endif %}</p>
+        {% if paper.url %}<a class="record-link" href="{{ paper.url }}">Conference / publication website</a>{% endif %}
+      </article>
+      {% endfor %}
+    </div>
+    {% endif %}
+  {% endfor %}
+</section>
 
-## Research Interests
+<section id="patents" class="page-section" aria-labelledby="patents-heading">
+  <h2 id="patents-heading">Patents</h2>
+  <article class="record patent">
+    <h3 class="record-title">Electroencephalogram-Based User Intent Inference Device and Method Using Sentence-Level Alignment Regardless of Input Form</h3>
+    <p class="authors"><strong>Seung-Han Kim</strong>, Ha-Na Jo, Jung-Sun Lee, Seong-Whan Lee</p>
+    <p class="record-detail">Korean patent application No. 10-2026-0127228</p>
+  </article>
+  <article class="record patent">
+    <h3 class="record-title">User-Personalized Method and System for Interpreting Atypical User Intent Expressions Based on Biosignals</h3>
+    <p class="authors"><strong>Seung-Han Kim</strong>, Ha-Na Jo, Seo-Hyun Lee, Seong-Whan Lee</p>
+    <p class="record-detail">Korean patent application No. 10-2025-0182664</p>
+  </article>
+</section>
 
-- **Brain–Computer Interfaces (BCIs):** invasive and non-invasive neural decoding
-- **Neural Signal Decoding:** EEG and intracortical signal analysis, spectral representation learning
-- **Domain Generalization:** cross-subject and cross-session generalization, temporal neural variability, calibration-free decoding
-- **Neural Foundation Models:** transferable representations for diverse neural and biosignal tasks
+<section id="experience" class="page-section" aria-labelledby="experience-heading">
+  <h2 id="experience-heading">Research Experience</h2>
+  <div class="timeline">
+    <article class="timeline-entry">
+      <p class="timeline-date">Mar. 2025 – Present</p>
+      <div><h3>Graduate Student Researcher</h3><p class="institution">Pattern Recognition &amp; Machine Learning Lab, Korea University</p><p>Deep learning models for neural signal decoding, biosignal analysis, and cross-domain generalization.</p></div>
+    </article>
+    <article class="timeline-entry">
+      <p class="timeline-date">Dec. 2023 – May 2024</p>
+      <div><h3>Research Student</h3><p class="institution">Affective Artificial Intelligence Lab</p><p>Built a VR-BCI interface in Unity and implemented SSVEP-based object control.</p></div>
+    </article>
+  </div>
+</section>
 
-## Selected Research Projects
+<section id="education" class="page-section" aria-labelledby="education-heading">
+  <h2 id="education-heading">Education</h2>
+  <div class="timeline">
+    <article class="timeline-entry">
+      <p class="timeline-date">Mar. 2025 – Present</p>
+      <div><h3>Korea University</h3><p class="institution">M.S. Student in Artificial Intelligence · Seoul, Korea</p><p>Advisor: Prof. Seong-Whan Lee</p></div>
+    </article>
+    <article class="timeline-entry">
+      <p class="timeline-date">Mar. 2019 – Feb. 2025</p>
+      <div><h3>Inha University</h3><p class="institution">B.S. in Electronic Engineering · Incheon, Korea</p><p>Advisor: Prof. ByungHyung Kim</p></div>
+    </article>
+  </div>
+</section>
 
-### Calibration-Free Intracortical Speech Decoding via Temporal Domain Generalization
-*Sep. 2026 – Present | Korea University*
-
-Investigating longitudinal neural variability and developing adaptive neural decoders for unseen recording sessions without target-session calibration.
-
-### Adaptive Spectral Token Learning for EEG-Based Intention Decoding Under Open-Ended Speech
-*Jan. – Oct. 2026 | Korea University*
-
-Developed adaptive spectral representation learning methods for EEG-based intention decoding and evaluated cross-subject generalization.
-
-### Clinical EEG Dataset Development for Patients with Speech and Language Disorders
-*Oct. 2025 – Present | Korea University*
-
-Contributing to clinical EEG data collection and the development of a multi-session neural signal dataset for speech-related paradigms.
-
-### Deep SSVEP Speller Implementation
-*Sep. – Dec. 2023 | Affective Artificial Intelligence Lab*
-
-Implemented an SSVEP-based speller by porting the model from MATLAB to Python and evaluated its performance on EEG datasets.
-
-## Manuscripts and Publications
-
-<ul>
-{% for paper in site.data.publications.main %}
-  <li style="margin-bottom: 1rem;">
-    <strong>{{ paper.title }}</strong><br>
-    {{ paper.authors }}<br>
-    <em>{{ paper.conference }}</em>{% if paper.notes %} — {{ paper.notes }}{% endif %}
-  </li>
-{% endfor %}
-</ul>
-
-## Research Experience
-
-- **Graduate Student Researcher**, Pattern Recognition & Machine Learning Lab, Korea University (Mar. 2025 – Present)
-  - Deep learning for neural signal decoding, biosignal analysis, and cross-domain generalization.
-- **Research Student**, Affective Artificial Intelligence Lab (Dec. 2023 – May 2024)
-  - Built a VR-BCI interface in Unity and implemented SSVEP-based object control.
-
-## Education
-
-- **Korea University**, M.S. Student in Artificial Intelligence (Mar. 2025 – Present)
-  - Advisor: Prof. Seong-Whan Lee
-- **Inha University**, B.S. in Electronic Engineering (Mar. 2019 – Feb. 2025)
-  - Advisor: Prof. ByungHyung Kim
-
-## Patent Applications
-
-- **Electroencephalogram-Based User Intent Inference Device and Method Using Sentence-Level Alignment Regardless of Input Form** — Korean patent application no. 10-2026-0127228.
-- **User-Personalized Method and System for Interpreting Atypical User Intent Expressions Based on Biosignals** — Korean patent application no. 10-2025-0182664.
-
-## Contact
-
-For research inquiries, please contact me at [s_h_kim@korea.ac.kr](mailto:s_h_kim@korea.ac.kr).
+<section id="contact" class="page-section contact-section" aria-labelledby="contact-heading">
+  <h2 id="contact-heading">Contact</h2>
+  <p>Feel free to contact me about neural AI research and potential collaborations.</p>
+  {% if site.email %}<p><a href="mailto:{{ site.email }}">{{ site.email }}</a></p>{% endif %}
+  {% if site.cv_link %}<p><a href="{{ site.cv_link | relative_url }}" target="_blank" rel="noopener">Download public CV (PDF)</a></p>{% endif %}
+</section>

@@ -1,7 +1,12 @@
 # Basic Information
 title: "Seung-Han Kim"
+name_ko: "김승한"
+initials: "SK"
 position: "M.S. Student in Artificial Intelligence"
 affiliation: "Korea University"
+lab: "Pattern Recognition & Machine Learning Lab"
+location: "Seoul, Republic of Korea"
+last_updated: "December 2026"
 affiliation_link: "https://www.korea.ac.kr/"
 email: "s_h_kim@korea.ac.kr"
 

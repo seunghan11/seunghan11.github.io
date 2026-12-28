@@ -1,23 +1,27 @@
 main:
   - title: "Adaptive Spectral Token Learning for EEG-Based Intention Decoding Under Open-Ended Speech"
     authors: "<strong>Seung-Han Kim</strong>, Ha-Na Jo, Seong-Whan Lee"
+    category: journal
     conference_short: "IEEE Access"
     conference: "IEEE Access"
     notes: "Under revision; not yet published"
 
   - title: "Toward Robust EEG-Based Speech Detection Using Vowel-Specific Temporal and Spectral Features"
     authors: "<strong>Seung-Han Kim</strong>, Seo-Hyun Lee"
+    category: international
     conference_short: "BCI 2027"
-    conference: "15th International Winter Conference on Brain-Computer Interface (BCI 2027), Jeongseon, Korea, February 2027"
+    conference: "15th International Winter Conference on Brain-Computer Interface (BCI 2027), Jeongseon, Korea, February 22–24, 2027"
     notes: "Accepted; poster presentation scheduled"
 
   - title: "가상현실에서 짧은 신호 길이를 활용한 시간영역 SSVEP-BCI 시스템 속도 향상"
     authors: "<strong>Seung-Han Kim</strong>, Taegyun Jin, Hyemin Park, Heejae Jung"
+    category: domestic
     conference_short: "KCC 2024"
     conference: "Korea Computer Congress (KCC 2024), Jeju, Korea, June 2024"
     notes: "Oral presentation"
 
   - title: "VGG-Kface: An Optimization Study on Korean Face Recognition Using VGG-Face"
     authors: "Seong-Chan Lee, <strong>Seung-Han Kim</strong>, Min-Gyeong Kim, Min-jin Cho, Beom-Seok Ko"
+    category: domestic
     conference_short: "KIPS"
     conference: "Korea Information Processing Society (KIPS), 2023"
