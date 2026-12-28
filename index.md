@@ -31,7 +31,7 @@ layout: portfolio
     <h3>Adaptive Spectral Token Learning for EEG-Based Intention Decoding Under Open-Ended Speech</h3>
     <p class="topic-tags">EEG · Spectral representations · Cross-subject generalization</p>
     <p>Exploring adaptive spectral representations for intention decoding during freely generated speech, using EEG data paired with audio. The study draws on 22,500 trials from 25 participants.</p>
-    <p class="my-work"><strong>My work:</strong> Model development, spectral token learning and neural decoding evaluation.</p>
+    <p class="my-work"><strong>My work:</strong> EEG and speech data acquisition, Model development, spectral token learning and neural decoding evaluation.</p>
   </article>
   <article class="research-entry">
     <div class="entry-meta"><span>Oct. 2025 – Present</span><span class="status">Ongoing</span></div>
