@@ -10,7 +10,7 @@ My research focuses on developing robust and generalizable AI models for invasiv
 
 ## Research Interests
 
-- **Brain–Computer Interfaces (BCIs):** invasive and non-invasive neural decoding, speech BCIs
+- **Brain–Computer Interfaces (BCIs):** invasive and non-invasive neural decoding
 - **Neural Signal Decoding:** EEG and intracortical signal analysis, spectral representation learning
 - **Domain Generalization:** cross-subject and cross-session generalization, temporal neural variability, calibration-free decoding
 - **Neural Foundation Models:** transferable representations for diverse neural and biosignal tasks
