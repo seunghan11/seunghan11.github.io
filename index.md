@@ -20,7 +20,7 @@ layout: portfolio
 <section id="research" class="page-section" aria-labelledby="research-heading">
   <div class="section-heading"><h2 id="research-heading">Selected Research</h2><span class="section-meta">2023 – Present</span></div>
   <article class="research-entry">
-    <div class="entry-meta"><span>Dec. 2026 – Present</span><span class="status">Ongoing</span></div>
+    <div class="entry-meta"><span>Oct. 2026 – Present</span><span class="status">Ongoing</span></div>
     <h3>Multiscale Brain Dynamics Modeling for Neurological Disorders</h3>
     <p class="topic-tags">Multiscale neuroscience · Neural dynamics · Foundation models</p>
     <p>Investigating spatiotemporal and cross-scale neural dynamics in epilepsy, Parkinson’s disease, and Alzheimer’s disease, toward a unified brain dynamics foundation model.</p>
