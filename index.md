@@ -24,7 +24,7 @@ layout: portfolio
     <h3>Calibration-Free Intracortical Speech Decoding via Temporal Domain Generalization</h3>
     <p class="topic-tags">Invasive BCI · Neural drift · Temporal generalization</p>
     <p>Investigating longitudinal neural variability and developing adaptive neural decoders for speech decoding in unseen recording sessions without target-session calibration.</p>
-    <p class="my-work"><strong>My work:</strong> Neural distribution analysis, temporal modeling, decoder design and experimental evaluation.</p>
+    <p class="my-work"><strong>My work:</strong> Neural trajectory analysis, temporal modeling, decoder design and experimental evaluation.</p>
   </article>
   <article class="research-entry">
     <div class="entry-meta"><span>Jan. – Oct. 2026</span><span class="status">Manuscript under revision</span></div>
